@@ -1,0 +1,54 @@
+{
+  "faqs": [
+	{
+	  "id": 1,
+	  "question": "What is your shipping time?",
+	  "answer": "We typically ship orders within 1-2 business days. Delivery takes 5-7 business days for standard shipping within the country."
+	},
+	{
+	  "id": 2,
+	  "question": "What is your return policy?",
+	  "answer": "We accept returns within 30 days of purchase for unused, unopened products with original packaging intact. Please contact our support team to initiate a return."
+	},
+	{
+	  "id": 3,
+	  "question": "How long does a refund take?",
+	  "answer": "Refunds are processed within 7-10 business days after we receive and inspect the returned item. The amount will be credited back to your original payment method."
+	},
+	{
+	  "id": 4,
+	  "question": "Do you offer cash on delivery?",
+	  "answer": "Yes, we offer cash on delivery for orders within selected areas. You can select this option at checkout and pay when your order arrives."
+	},
+	{
+	  "id": 5,
+	  "question": "Do you ship internationally?",
+	  "answer": "Yes, we ship to over 50 countries. International shipping takes 10-20 business days depending on the destination. Additional customs duties may apply."
+	},
+	{
+	  "id": 6,
+	  "question": "Can I cancel my order?",
+	  "answer": "Orders can be cancelled within 24 hours of placement before they enter the shipping process. After that, you may need to arrange a return once received."
+	},
+	{
+	  "id": 7,
+	  "question": "Are your products authentic?",
+	  "answer": "All our skincare products are 100% authentic and sourced directly from authorized distributors or manufacturers. We guarantee product authenticity with every purchase."
+	},
+	{
+	  "id": 8,
+	  "question": "How can I contact customer support?",
+	  "answer": "You can reach our customer support team via email at support@skincarebot.com or call 1-800-SKINCARE. We're available Monday-Friday, 9 AM to 6 PM EST."
+	},
+    {
+      "id": 9,
+      "question": "Do you offer discounts or promotions?",
+      "answer": "Yes, we regularly offer discounts and promotions. Sign up for our newsletter to receive updates on the latest deals and exclusive offers."
+    },
+    {
+        "id": 10,
+        "question": "Can I track my order?",
+        "answer": "Yes, once your order is shipped, you will receive a tracking number via email. You can use this number to track your order on our website or the carrier's website."
+    }
+  ]
+}

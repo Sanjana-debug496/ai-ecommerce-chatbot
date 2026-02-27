@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "name": "GlowRevive Vitamin C Serum",
+    "category": "Serum",
+    "price": 1200,
+    "skin_type": ["oily", "combination"],
+    "concern": ["dull skin", "pigmentation"],
+    "ingredients": ["Vitamin C", "Hyaluronic Acid"],
+    "rating": 4.5,
+    "stock": true,
+    "description": "Brighten your complexion with GlowRevive Vitamin C Serum, enriched with powerful antioxidants to combat dullness and pigmentation."
+  },
+  {
+    "id": 2,
+    "name": "HydraBalance Moisturizer",
+    "category": "Moisturizer",
+    "price": 900,
+    "skin_type": ["dry", "sensitive"],
+    "concern": ["dryness", "sensitivity"],
+    "ingredients": ["Niacinamide", "Ceramides"],
+    "rating": 4.7,
+    "stock": true,
+    "description": "HydraBalance Moisturizer provides deep hydration and strengthens the skin barrier, perfect for dry and sensitive skin types."
+  },
+  {
+    "id": 3,
+    "name": "ClearPore Salicylic Cleanser",
+    "category": "Cleanser",
+    "price": 500,
+    "skin_type": ["oily", "combination"],
+    "concern": ["acne", "oil control"],
+    "ingredients": ["Salicylic Acid", "Tea Tree Oil"],
+    "rating": 4.3,
+    "stock": true,
+    "description": "ClearPore Salicylic Cleanser effectively removes excess oil and impurities, helping to prevent breakouts and control shine."
+  },
+  {
+    "id": 4,
+    "name": "SunGuard SPF 50 Sunscreen",
+    "category": "Sunscreen",
+    "price": 800,
+    "skin_type": ["all"],
+    "concern": ["sun protection"],
+    "ingredients": ["Zinc Oxide", "Titanium Dioxide"],
+    "rating": 4.8,
+    "stock": true,
+    "description": "SunGuard SPF 50 offers broad-spectrum protection against harmful UV rays, keeping your skin safe and healthy under the sun."
+  },
+    {
+      "id": 5,
+      "name": "PigmentFade Advanced Serum",
+      "category": "Serum",
+      "price": 1100,
+      "skin_type": ["combination", "oily"],
+      "concern": ["pigmentation", "dull skin"],
+      "ingredients": ["Niacinamide", "Vitamin C", "Licorice Extract"],
+      "rating": 4.6,
+      "stock": true,
+      "description": "PigmentFade Advanced Serum targets dark spots and uneven skin tone with a potent blend of brightening ingredients for visibly clearer skin."
+    },
+    {
+      "id": 6,
+      "name": "SilkTouch Gentle Cleanser",
+      "category": "Cleanser",
+      "price": 600,
+      "skin_type": ["sensitive", "dry"],
+      "concern": ["sensitivity", "dryness"],
+      "ingredients": ["Aloe Vera", "Chamomile"],
+      "rating": 4.4,
+      "stock": true,
+      "description": "SilkTouch Gentle Cleanser is a mild, fragrance-free formula that cleanses without stripping natural oils, ideal for sensitive skin."
+    },
+    {
+      "id": 7,
+      "name": "LuxeHydra Deep Moisturizer",
+      "category": "Moisturizer",
+      "price": 1300,
+      "skin_type": ["dry", "sensitive"],
+      "concern": ["dryness", "sensitivity"],
+      "ingredients": ["Hyaluronic Acid", "Ceramides", "Peptides"],
+      "rating": 4.9,
+      "stock": true,
+      "description": "LuxeHydra Deep Moisturizer is an intensive treatment that replenishes moisture and restores the skin barrier for ultra-soft, supple skin."
+    },
+    {
+      "id": 8,
+      "name": "MatteControl Oil-Free Serum",
+      "category": "Serum",
+      "price": 950,
+      "skin_type": ["oily", "combination"],
+      "concern": ["oil control", "acne"],
+      "ingredients": ["Salicylic Acid", "Niacinamide", "Zinc"],
+      "rating": 4.2,
+      "stock": false,
+      "description": "MatteControl Oil-Free Serum minimizes pores and controls excess sebum production for a smooth, matte finish throughout the day."
+    },
+    {
+      "id": 9,
+      "name": "RadiantGlow Sunscreen Lotion",
+      "category": "Sunscreen",
+      "price": 700,
+      "skin_type": ["all"],
+      "concern": ["sun protection"],
+      "ingredients": ["Zinc Oxide", "Vitamin E"],
+      "rating": 4.7,
+      "stock": true,
+      "description": "RadiantGlow Sunscreen Lotion provides daily UV protection with a lightweight, non-greasy formula that leaves skin glowing and protected."
+    },
+    {
+      "id": 10,
+      "name": "SensiCare Hydrating Moisturizer",
+      "category": "Moisturizer",
+      "price": 850,
+      "skin_type": ["sensitive", "combination"],
+      "concern": ["sensitivity", "dryness"],
+      "ingredients": ["Centella Asiatica", "Hyaluronic Acid", "Ceramides"],
+      "rating": 4.5,
+      "stock": true,
+      "description": "SensiCare Hydrating Moisturizer soothes irritated skin while providing lasting hydration, making it perfect for reactive and sensitive skin types."
+    }
+  ]
